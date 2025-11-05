@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="css/estilo.css">
+        <link rel="styleshett" href="img/fondo-inicio.webp">
+        <title>LP Desarrollo Web</title> 
+    </head>
+
+    <body>
+    <!--Seccion Inicio-->
+    <section id="inicio">
+        <div class="contenido">
+            <header>
+                <div class="contenido-header">
+                    <h1>/RV/</h1>
+                    <nav id="nav" class="">
+                        <ul id="links">
+                            <li><a href="#inicio" class="seleccionado" onclick="seleccionar(this)">INICIO</a></li>
+                            <li><a href="#sobremi"  onclick="seleccionar(this)">SOBRE MI</a></li>
+                            <li><a href="#servicios"  onclick="seleccionar(this)">SERVICIOS</a></li>
+                            <li><a href="#portfolio"  onclick="seleccionar(this)">PORTAFOLIO</a></li>
+                            <li><a href="#contacto"  onclick="seleccionar(this)">CONTACTO</a></li>
+                        </ul>
+                    </nav>
+                    <div id="icono-nav" onclick="responsiveMenu()">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                    <div class="redes">
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </header>
+            <div class="presentacion">
+                <p class="Bienvenidos">Bienvenidos</p>
+                <h2>Soy<span>Ronald Vargas</span>, Ingeniero en Software con IA</h2>
+                <p class="descripcion">Mi enfoque se centra en crear soluciones innovadoras y eficientes que transforman ideas en resultados concretos. Comprometido con la excelencia y la mejora continua, estoy aquí para llevar tu proyecto al siguiente nivel.</p>
+                <a href="#portafolio">Ir a Portafolio</a>
+            </div>
+        </div>
+    </section>
+    <!--Seccion Sobre Mi-->
+    <section id="sobremi">
+        <div class="contenedor-foto">
+            <img src="img/5.jpg" alt="">
+        </div>
+        <div class="sobremi">
+            <p class="titulo-seccion">Sobre Mi</p>
+            <h2>Hola, soy<span>Ronald Vargas</span></h2>
+            <h3>Ingeniero en software con IA</h3>
+            <p>Me considero una persona curiosa, persistente y siempre dispuesta a aprender. Mi pasión por la tecnología me impulsa a enfrentar nuevos retos con creatividad y disciplina. Me gusta trabajar de manera colaborativa, buscando siempre soluciones innovadoras y eficientes que logren un impacto real. Soy alguien comprometido con la excelencia y el crecimiento continuo, tanto profesional como personalmente.</p>
+            <p>"La tecnología no solo transforma lo que hacemos, sino cómo pensamos y crecemos."</p>
+            <a href="#">Descargar CV</a>
+        </div>
+    </section>
+    <!--Seccion Servicio-->
+    <section id="servicios">
+        <h3 class="titulo-seccion">MIS SERVICIOS</h3>
+        <div class="fila">
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-code"></i></span>
+                <h4>Elaboracion de programas Web</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Web</li>
+                    <li>Graphic</li>
+                    <li>Seo</li>
+                </ul>
+                <p>Ofrezco desarrollo de software a medida, incluyendo aplicaciones web, soluciones en Java, Python y la integración de tecnologías avanzadas. Ya sea que necesites una página web funcional, sistemas personalizados o aplicaciones inteligentes, te ayudo a llevar tus ideas a la realidad con soluciones innovadoras y escalables.</p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-code"></i></span>
+                <h4>Game Development</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Greenfoot</li>
+                    <li>Unity (C#)</li>
+                    <li>Alice</li>
+                </ul>
+                <p>Uso de entornos como Greenfoot, Unity (C#), Unreal Engine (C++) o Alice para crear videojuegos 2D y 3D. Se pueden desarrollar desde juegos educativos hasta experiencias inmersivas.</p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-code"></i></span>
+                <h4>Aplicaciones de Escritorio y Software a Medida</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>C++</li>
+                </ul>
+                <p>Programas creados en Java, Python, C++ para automatizar procesos, gestionar información y ofrecer soluciones personalizadas a empresas o usuarios. Ideal para sistemas internos, ERP, facturación o inventarios.</p>
+            </div>
+        </div>
+        <div class="fila">
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-code"></i></span>
+                <h4>Programación Móvil</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>Android</li>
+                    <li>iOS</li>
+                    <li>Flutter</li>
+                </ul>
+                <p>Mobile Apps
+                                Desarrollo de aplicaciones para Android . Aplicaciones útiles para negocios, entretenimiento, educación o productividad.</p>
+            </div>
+            <div class="servicio">
+                <span class="icono"><i class="fa-solid fa-code"></i></span>
+                <h4>Inteligencia Artificial y Ciencia de Datos</h4>
+                <hr>
+                <ul class="servicios-tag">
+                    <li>PyTorch</li>
+                    <li>Scikit-learn</li>
+                    <li>TensorFlow</li>
+                </ul>
+                <p>Aplicaciones en Python  para análisis de datos, predicciones, chatbots, visión artificial y sistemas inteligentes. Usado en sectores como salud, finanzas, marketing y automatización.</p>
+         
+        </div>
+    </section>
+    <!--Seccion Habilidades-->
+    <div class="contenedor-skills" id="skills">
+        <h3>HABILIDADES</h3>
+        <div class="skill">
+            <div class="info">
+                <p><span class="lista"></span>Html & Css</p>
+                <span class="porcentaje">95%</span>
+            </div>
+            <div class="barra">
+                <div id="html" clas="barra-progreso1"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="info">
+                <p><span class="lista"></span>Javascript</p>
+                <span class="porcentaje">90%</span>
+            </div>
+            <div class="barra">
+                <div id="js" clas=""></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="info">
+                <p><span class="lista"></span>Base de datos</p>
+                <span class="porcentaje">90%</span>
+            </div>
+            <div class="barra">
+                <div id="bd" clas=""></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="info">
+                <p><span class="lista"></span>Photoshop</p>
+                <span class="porcentaje">85%</span>
+            </div>
+            <div class="barra">
+                <div id="ps" clas=""></div>
+            </div>
+        </div>
+    </div>
+    <!--Seccion Portafolio-->
+    <section id="portfolio">
+        <h3 class="titulo-seccion">MIS PROYECTOS</h3>
+        <div class="fila">
+            <div class="proyecto">
+                <div class="overlay"></div>
+                <img src="img/13.jpg" alt="">
+                <div class="info">
+                    <h4>Gestor de Tareas Web</h4>
+                    <p>Creé una aplicación web simple para organizar tareas diarias, con funciones de agregar, editar y marcar como completadas. Utilicé HTML, CSS, JavaScript y un backend en Python (Flask + SQLite). La app es responsiva y fácil de usar desde PC o móvil.</p>
+                </div>
+            </div>
+              <div class="proyecto">
+                <div class="overlay"></div>
+                <img src="img/14.jpg" alt="">
+                <div class="info">
+                    <h4>Sistema de Inventario para Empresa</h4>
+                    <p>Desarrollé un sistema de gestión de inventario para una pequeña empresa, permitiendo registrar productos, controlar stock y generar reportes básicos. Fue creado con Java y MySQL, asegurando un manejo rápido y confiable de la información.</p>
+                </div>
+            </div>
+              <div class="proyecto">
+                <div class="overlay"></div>
+                <img src="img/15.jpg" alt="">
+                <div class="info">
+                    <h4>Plataforma Web de Ventas</h4>
+                    <p>Trabajé en equipo en el desarrollo de una plataforma online. Me encargué del módulo de usuarios y seguridad en Django, coordinando con compañeros que implementaron la interfaz y la base de datos.</p>
+                </div>
+            </div>
+        </div>
+         <div class="fila">
+            <div class="proyecto">
+                <div class="overlay"></div>
+                <img src="img/1.jpg.png" alt="">
+                <div class="info">
+                    <h4>Videojuego “Alien Escape” en Greenfoot</h4>
+                    <p>Creé un videojuego 2D en Greenfoot donde un alien debe escapar de policías que lo persiguen. Programé las mecánicas de movimiento, detección de colisiones y aumento progresivo de dificultad. El juego combina diversión y lógica de programación en Java.</p>
+                </div>
+            </div>
+              <div class="proyecto">
+                <div class="overlay"></div>
+                <img src="img/10.jpg.png" alt="">
+                <div class="info">
+                    <h4>Sistema de Pagos con Módulos en Python</h4>
+                    <p>Desarrollé un programa en Python para una empresa que gestiona pagos de empleados. El sistema permite ingresar datos, mostrar cargo, bonificaciones y signo zodiacal del trabajador, utilizando módulos para organizar el código y mantenerlo escalable.</p>
+                </div>
+            </div>
+              <div class="proyecto">
+                <div class="overlay"></div>
+                <img src="img/11.jpg.png" alt="">
+                <div class="info">
+                    <h4>Sistema de Gestión Académica en Java (Eclipse)</h4>
+                    <p>Desarrollé un programa en Java (Eclipse IDE) para la empresa SENATI, que permite el ingreso de datos de instructores, alumnos y personal, con funciones de registro, consulta de calificaciones y diferentes opciones interactivas para la gestión académica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--seccion contacto-->
+    <section id="contacto">
+        <h3 class="titulo-seccion">Contactanos ahora</h3>
+        <div class="contenedor-form">
+            <form action="">
+                <div class="fila mitad">
+                    <input type="text" placeholder="Nombre Completo" class="input-mitad">
+                    <input type="text" placeholder="Direccion de Email" class="input-mitad">
+                </div>
+                <div class="fila">
+                    <input type="text" placeholder="tema..." class="input-full">
+                </div>
+                <div class="fila">
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Tu mensaje..." class="input-full"></textarea>
+                 </div>
+
+                 <input type="submit" value="Enviar Mensaje" class="btn-enviar">
+            </form>
+        </div>
+    </section>
+    <!--Seccion Footer-->
+    <footer>
+        <p>Todos los derechos reservados-2025</p>
+        <div class="redes">
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+
+    </body>
+
+    </html>
